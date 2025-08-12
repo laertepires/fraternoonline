@@ -43,7 +43,7 @@ export default function Login() {
   };
 
   return (
-    <div className="max-w-sm mx-auto py-10 min-h-screen">
+    <div className="max-w-sm mx-auto py-30 min-h-screen">
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
         <div>
           <Label className="mb-1" htmlFor="email">
